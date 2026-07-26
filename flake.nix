@@ -10,7 +10,7 @@
 	  Happy development :)
 	'';
       };
-      python-pip = {
+      python = {
 	description = "Basic Python enviroment with pip (nixpkgs-26.05)";
 	path = ./python;
 	welcomeText = ''
