@@ -12,18 +12,28 @@
   in {
     devShells.${system} = {
       default = pkgs.mkShell {
+      
+      # Install packages from nixpkgs
 	packages = with pkgs; [
 	  # Python
 	  python314
-
 	]++ (with pkgs.python314Packages; [
 	  # Dependencies
+            uvicorn
 
 	]);
 
+	# Install all dependencies of a package
+#        inputsFrom = with pkgs; [];
+
+	# Commands run before starting the shell
 	shellHook = ''
 	  python --version
+          uvicorn --version
 	'';
+
+	# Enviroment variables
+#        ENVVAR = "value";
       };
     };
   };
