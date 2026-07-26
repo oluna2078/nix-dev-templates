@@ -14,7 +14,7 @@
 	description = "Basic Python enviroment with pip (nixpkgs-26.05)";
 	path = ./python;
 	welcomeText = ''
-	  Installed Python 3.14.
+	  Python version set to: Python 3.14.
 
 	  Add some packages to the flake and you're good to go!
 	'';
