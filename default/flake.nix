@@ -2,14 +2,22 @@
   description = "An empty canvas.";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
   };
 
-  outputs = { nixpkgs, ... }:
+  outputs = { self, nixpkgs, ... }:
   let
     system = "x86_64-linux";
-    #pkgs = import nixpkgs { inherit system; };
+    pkgs = import nixpkgs { inherit system; };
   in {
-    packages.${system}.hello = nixpkgs.legacyPackages.${system}.hello;
+    devShells.${system}.default = pkgs.mkShell {
+      packages = with pkgs; [
+	hello
+      ];
+
+      shellHook = ''
+	${pkgs.hello}/bin/hello
+      '';
+    };
   };
 }
