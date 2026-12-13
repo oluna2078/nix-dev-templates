@@ -19,6 +19,16 @@
 	  Add some packages to the flake and you're good to go!
 	'';
       };
+      web-php = {
+	description = "Webdev with browser-sync, sass and PHP (nixpkgs-unstable)";
+	path = ./python;
+	welcomeText = ''
+	  NOTE: For browser-sync, the Sass compiler and PHP to run you'll need 3 shells.
+	  NOTE: NodeJS will be installed but all packages will be locally installed in this directory.
+
+	  Happy development!
+	'';
+      };
     };
   };
 }
