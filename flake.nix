@@ -26,7 +26,8 @@
 	  NOTE: For browser-sync, the Sass compiler and PHP to run you'll need 3 shells.
 	  NOTE: NodeJS will be installed but all packages will be locally installed in this directory.
 
-	  Happy development!
+	  Enter the default shell for development.
+	  Have a nice day!
 	'';
       };
     };
