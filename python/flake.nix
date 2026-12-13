@@ -1,5 +1,5 @@
 {
-  description = "An empty canvas.";
+  description = "very simple Python development";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
